@@ -1,12 +1,12 @@
 {
   "total_sent": 64,
-  "total_checked": 7229,
-  "filtered_irrelevant": 7131,
+  "total_checked": 7324,
+  "filtered_irrelevant": 7226,
   "filtered_duplicate": 34,
   "total_sources_ok": 4,
   "total_sources_fail": 11,
-  "run_count": 66,
-  "last_run": "1405/09/27 08:23",
+  "run_count": 67,
+  "last_run": "1405/09/27 14:37",
   "by_source": {
     "خبرگزاری ایرنا - محیط‌زیست": 4,
     "روزنامه آرمان ملی": 1,
@@ -46,13 +46,14 @@
     "20": 0,
     "16": 4,
     "9": 0,
-    "4": 0
+    "4": 0,
+    "14": 0
   },
   "today_key": "14050927",
   "today": {
     "sent": 0,
-    "checked": 190,
-    "filtered_irrelevant": 188,
+    "checked": 285,
+    "filtered_irrelevant": 283,
     "filtered_duplicate": 2
   },
   "daily_top": {},
@@ -62,7 +63,7 @@
       "raw_status": "timeout",
       "count": 0,
       "group": "رسمی",
-      "last_check": "2026-12-18 04:50:36"
+      "last_check": "2026-12-18 11:04:49"
     },
     "خبرگزاری ایرنا - محیط‌زیست": {
       "status": "healthy",
@@ -97,35 +98,35 @@
       "raw_status": "empty",
       "count": 0,
       "group": "رسمی",
-      "last_check": "2026-12-18 04:50:37"
+      "last_check": "2026-12-18 11:04:50"
     },
     "وزارت نیرو": {
       "status": "slow",
       "raw_status": "timeout",
       "count": 0,
       "group": "رسمی",
-      "last_check": "2026-12-18 04:51:34"
+      "last_check": "2026-12-18 11:05:48"
     },
     "وزارت جهاد کشاورزی": {
       "status": "slow",
       "raw_status": "timeout",
       "count": 0,
       "group": "رسمی",
-      "last_check": "2026-12-18 04:52:25"
+      "last_check": "2026-12-18 11:06:39"
     },
     "سازمان جنگل‌ها و مراتع": {
       "status": "slow",
       "raw_status": "timeout",
       "count": 0,
       "group": "رسمی",
-      "last_check": "2026-12-18 04:53:16"
+      "last_check": "2026-12-18 11:07:30"
     },
     "شرکت مدیریت منابع آب": {
       "status": "inactive",
       "raw_status": "http_404",
       "count": 0,
       "group": "رسمی",
-      "last_check": "2026-12-18 04:53:19"
+      "last_check": "2026-12-18 11:07:34"
     },
     "خبرگزاری صداوسیما": {
       "status": "inactive",
@@ -265,14 +266,14 @@
       "raw_status": "ok",
       "count": 5,
       "group": "رسمی",
-      "last_check": "2026-12-18 04:53:40"
+      "last_check": "2026-12-18 11:07:46"
     },
     "روزنامه ایران": {
       "status": "unstable",
       "raw_status": "empty",
       "count": 0,
       "group": "رسمی",
-      "last_check": "2026-12-18 04:53:34"
+      "last_check": "2026-12-18 11:07:38"
     },
     "روزنامه شرق": {
       "status": "inactive",
@@ -370,49 +371,49 @@
       "raw_status": "ok",
       "count": 30,
       "group": "رسمی",
-      "last_check": "2026-12-18 04:48:44"
+      "last_check": "2026-12-18 11:02:51"
     },
     "ایسنا - محیط‌زیست": {
       "status": "unstable",
       "raw_status": "empty",
       "count": 0,
       "group": "رسمی",
-      "last_check": "2026-12-18 04:48:46"
+      "last_check": "2026-12-18 11:02:53"
     },
     "مهر - محیط‌زیست": {
       "status": "healthy",
       "raw_status": "ok",
       "count": 30,
       "group": "رسمی",
-      "last_check": "2026-12-18 04:48:47"
+      "last_check": "2026-12-18 11:02:54"
     },
     "فارس - محیط‌زیست": {
       "status": "unstable",
       "raw_status": "empty",
       "count": 0,
       "group": "رسمی",
-      "last_check": "2026-12-18 04:48:51"
+      "last_check": "2026-12-18 11:03:02"
     },
     "صداوسیما": {
       "status": "slow",
       "raw_status": "timeout",
       "count": 0,
       "group": "رسمی",
-      "last_check": "2026-12-18 04:49:43"
+      "last_check": "2026-12-18 11:03:54"
     },
     "ایبنا - محیط‌زیست": {
       "status": "healthy",
       "raw_status": "ok",
       "count": 30,
       "group": "رسمی",
-      "last_check": "2026-12-18 04:49:45"
+      "last_check": "2026-12-18 11:03:56"
     },
     "ریاست جمهوری": {
       "status": "unstable",
       "raw_status": "empty",
       "count": 0,
       "group": "رسمی",
-      "last_check": "2026-12-18 04:50:42"
+      "last_check": "2026-12-18 11:04:56"
     }
   }
 }
