@@ -1,12 +1,12 @@
 {
   "total_sent": 73,
-  "total_checked": 11029,
-  "filtered_irrelevant": 10898,
+  "total_checked": 11124,
+  "filtered_irrelevant": 10993,
   "filtered_duplicate": 58,
   "total_sources_ok": 4,
   "total_sources_fail": 11,
-  "run_count": 106,
-  "last_run": "1405/10/07 00:07",
+  "run_count": 107,
+  "last_run": "1405/10/07 04:23",
   "by_source": {
     "خبرگزاری ایرنا - محیط‌زیست": 4,
     "روزنامه آرمان ملی": 1,
@@ -56,8 +56,8 @@
   "today_key": "14051007",
   "today": {
     "sent": 0,
-    "checked": 95,
-    "filtered_irrelevant": 95,
+    "checked": 190,
+    "filtered_irrelevant": 190,
     "filtered_duplicate": 0
   },
   "daily_top": {},
@@ -67,7 +67,7 @@
       "raw_status": "timeout",
       "count": 0,
       "group": "رسمی",
-      "last_check": "2026-12-27 20:34:21"
+      "last_check": "2026-12-28 00:50:12"
     },
     "خبرگزاری ایرنا - محیط‌زیست": {
       "status": "healthy",
@@ -102,35 +102,35 @@
       "raw_status": "empty",
       "count": 0,
       "group": "رسمی",
-      "last_check": "2026-12-27 20:34:22"
+      "last_check": "2026-12-28 00:50:14"
     },
     "وزارت نیرو": {
       "status": "slow",
       "raw_status": "timeout",
       "count": 0,
       "group": "رسمی",
-      "last_check": "2026-12-27 20:35:28"
+      "last_check": "2026-12-28 00:51:19"
     },
     "وزارت جهاد کشاورزی": {
       "status": "slow",
       "raw_status": "timeout",
       "count": 0,
       "group": "رسمی",
-      "last_check": "2026-12-27 20:36:19"
+      "last_check": "2026-12-28 00:52:10"
     },
     "سازمان جنگل‌ها و مراتع": {
       "status": "slow",
       "raw_status": "timeout",
       "count": 0,
       "group": "رسمی",
-      "last_check": "2026-12-27 20:37:10"
+      "last_check": "2026-12-28 00:53:01"
     },
     "شرکت مدیریت منابع آب": {
       "status": "inactive",
       "raw_status": "http_404",
       "count": 0,
       "group": "رسمی",
-      "last_check": "2026-12-27 20:37:13"
+      "last_check": "2026-12-28 00:53:04"
     },
     "خبرگزاری صداوسیما": {
       "status": "inactive",
@@ -270,14 +270,14 @@
       "raw_status": "ok",
       "count": 5,
       "group": "رسمی",
-      "last_check": "2026-12-27 20:37:21"
+      "last_check": "2026-12-28 00:53:12"
     },
     "روزنامه ایران": {
       "status": "unstable",
       "raw_status": "empty",
       "count": 0,
       "group": "رسمی",
-      "last_check": "2026-12-27 20:37:14"
+      "last_check": "2026-12-28 00:53:05"
     },
     "روزنامه شرق": {
       "status": "inactive",
@@ -375,49 +375,49 @@
       "raw_status": "ok",
       "count": 30,
       "group": "رسمی",
-      "last_check": "2026-12-27 20:32:58"
+      "last_check": "2026-12-28 00:48:59"
     },
     "ایسنا - محیط‌زیست": {
       "status": "unstable",
       "raw_status": "empty",
       "count": 0,
       "group": "رسمی",
-      "last_check": "2026-12-27 20:33:00"
+      "last_check": "2026-12-28 00:49:01"
     },
     "مهر - محیط‌زیست": {
       "status": "healthy",
       "raw_status": "ok",
       "count": 30,
       "group": "رسمی",
-      "last_check": "2026-12-27 20:33:01"
+      "last_check": "2026-12-28 00:49:02"
     },
     "فارس - محیط‌زیست": {
       "status": "unstable",
       "raw_status": "empty",
       "count": 0,
       "group": "رسمی",
-      "last_check": "2026-12-27 20:33:05"
+      "last_check": "2026-12-28 00:49:08"
     },
     "صداوسیما": {
       "status": "inactive",
       "raw_status": "http_404",
       "count": 0,
       "group": "رسمی",
-      "last_check": "2026-12-27 20:33:11"
+      "last_check": "2026-12-28 00:49:20"
     },
     "ایبنا - محیط‌زیست": {
       "status": "healthy",
       "raw_status": "ok",
       "count": 30,
       "group": "رسمی",
-      "last_check": "2026-12-27 20:33:13"
+      "last_check": "2026-12-28 00:49:21"
     },
     "ریاست جمهوری": {
       "status": "unstable",
       "raw_status": "empty",
       "count": 0,
       "group": "رسمی",
-      "last_check": "2026-12-27 20:34:30"
+      "last_check": "2026-12-28 00:50:21"
     }
   }
 }
