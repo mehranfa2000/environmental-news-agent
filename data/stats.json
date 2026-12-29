@@ -1,12 +1,12 @@
 {
   "total_sent": 73,
-  "total_checked": 11504,
-  "filtered_irrelevant": 11373,
+  "total_checked": 11599,
+  "filtered_irrelevant": 11468,
   "filtered_duplicate": 58,
   "total_sources_ok": 4,
   "total_sources_fail": 11,
-  "run_count": 111,
-  "last_run": "1405/10/08 14:13",
+  "run_count": 112,
+  "last_run": "1405/10/08 22:14",
   "by_source": {
     "خبرگزاری ایرنا - محیط‌زیست": 4,
     "روزنامه آرمان ملی": 1,
@@ -56,8 +56,8 @@
   "today_key": "14051008",
   "today": {
     "sent": 0,
-    "checked": 190,
-    "filtered_irrelevant": 190,
+    "checked": 285,
+    "filtered_irrelevant": 285,
     "filtered_duplicate": 0
   },
   "daily_top": {},
@@ -67,7 +67,7 @@
       "raw_status": "timeout",
       "count": 0,
       "group": "رسمی",
-      "last_check": "2026-12-29 10:41:33"
+      "last_check": "2026-12-29 18:41:46"
     },
     "خبرگزاری ایرنا - محیط‌زیست": {
       "status": "healthy",
@@ -102,35 +102,35 @@
       "raw_status": "empty",
       "count": 0,
       "group": "رسمی",
-      "last_check": "2026-12-29 10:41:35"
+      "last_check": "2026-12-29 18:41:48"
     },
     "وزارت نیرو": {
       "status": "slow",
       "raw_status": "timeout",
       "count": 0,
       "group": "رسمی",
-      "last_check": "2026-12-29 10:42:40"
+      "last_check": "2026-12-29 18:42:54"
     },
     "وزارت جهاد کشاورزی": {
       "status": "slow",
       "raw_status": "timeout",
       "count": 0,
       "group": "رسمی",
-      "last_check": "2026-12-29 10:43:31"
+      "last_check": "2026-12-29 18:43:45"
     },
     "سازمان جنگل‌ها و مراتع": {
-      "status": "inactive",
-      "raw_status": "error",
+      "status": "slow",
+      "raw_status": "timeout",
       "count": 0,
       "group": "رسمی",
-      "last_check": "2026-12-29 10:43:37"
+      "last_check": "2026-12-29 18:44:36"
     },
     "شرکت مدیریت منابع آب": {
       "status": "inactive",
       "raw_status": "http_404",
       "count": 0,
       "group": "رسمی",
-      "last_check": "2026-12-29 10:43:43"
+      "last_check": "2026-12-29 18:44:41"
     },
     "خبرگزاری صداوسیما": {
       "status": "inactive",
@@ -270,14 +270,14 @@
       "raw_status": "ok",
       "count": 5,
       "group": "رسمی",
-      "last_check": "2026-12-29 10:43:48"
+      "last_check": "2026-12-29 18:44:47"
     },
     "روزنامه ایران": {
       "status": "unstable",
       "raw_status": "empty",
       "count": 0,
       "group": "رسمی",
-      "last_check": "2026-12-29 10:43:43"
+      "last_check": "2026-12-29 18:44:41"
     },
     "روزنامه شرق": {
       "status": "inactive",
@@ -375,49 +375,49 @@
       "raw_status": "ok",
       "count": 30,
       "group": "رسمی",
-      "last_check": "2026-12-29 10:40:15"
+      "last_check": "2026-12-29 18:40:39"
     },
     "ایسنا - محیط‌زیست": {
       "status": "unstable",
       "raw_status": "empty",
       "count": 0,
       "group": "رسمی",
-      "last_check": "2026-12-29 10:40:17"
+      "last_check": "2026-12-29 18:40:42"
     },
     "مهر - محیط‌زیست": {
       "status": "healthy",
       "raw_status": "ok",
       "count": 30,
       "group": "رسمی",
-      "last_check": "2026-12-29 10:40:18"
+      "last_check": "2026-12-29 18:40:43"
     },
     "فارس - محیط‌زیست": {
       "status": "unstable",
       "raw_status": "empty",
       "count": 0,
       "group": "رسمی",
-      "last_check": "2026-12-29 10:40:23"
+      "last_check": "2026-12-29 18:40:48"
     },
     "صداوسیما": {
       "status": "inactive",
       "raw_status": "http_404",
       "count": 0,
       "group": "رسمی",
-      "last_check": "2026-12-29 10:40:31"
+      "last_check": "2026-12-29 18:41:04"
     },
     "ایبنا - محیط‌زیست": {
       "status": "healthy",
       "raw_status": "ok",
       "count": 30,
       "group": "رسمی",
-      "last_check": "2026-12-29 10:40:33"
+      "last_check": "2026-12-29 18:41:06"
     },
     "ریاست جمهوری": {
       "status": "unstable",
       "raw_status": "empty",
       "count": 0,
       "group": "رسمی",
-      "last_check": "2026-12-29 10:41:43"
+      "last_check": "2026-12-29 18:41:55"
     }
   }
 }
